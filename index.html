@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A4 CV - Kashif Baig</title>
+  <style>
+    body {
+      font-family: "Calibri", Arial, sans-serif;
+      margin: 0;
+      background: #ccc;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 210mm;      /* A4 width */
+      height: 297mm;     /* A4 height */
+      background: #fff;
+      display: flex;
+      box-shadow: 0 0 8px rgba(0,0,0,0.4);
+      page-break-after: always;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 35%;
+      border-right: 2px solid #e0e0e0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .name-box {
+      text-align: center;
+      border: 2px solid #008080;
+      padding: 25px 15px;
+      margin-bottom: 20px;
+    }
+    .name-box h1 {
+      font-size: 24px;
+      color: #008080;
+      margin: 0;
+    }
+    .name-box h2 {
+      font-size: 20px;
+      color: #008080;
+      margin: 5px 0 0;
+      font-weight: normal;
+    }
+
+    .section-title {
+      color: #008080;
+      font-weight: bold;
+      border-bottom: 1px solid #ccc;
+      margin-top: 15px;
+      margin-bottom: 8px;
+      padding-bottom: 4px;
+      font-size: 16px;
+    }
+
+    .sidebar p, .sidebar li {
+      font-size: 12px;
+      line-height: 1.4;
+      margin: 4px 0;
+    }
+
+    /* Main Content */
+    .main {
+      width: 65%;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .main h2 {
+      color: #008080;
+      margin-top: 15px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 4px;
+      font-size: 16px;
+    }
+    .job {
+      margin-bottom: 10px;
+    }
+    .job h3 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: bold;
+      color: #333;
+    }
+    .job p {
+      margin: 2px 0;
+      font-size: 12px;
+      color: #444;
+    }
+    .job ul {
+      margin: 3px 0 0 18px;
+      font-size: 12px;
+    }
+
+    .main ul {
+      margin: 3px 0 0 18px;
+      font-size: 12px;
+    }
+
+    /* Print/PDF */
+    @page {
+      size: A4;
+      margin: 0;
+    }
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+      .container {
+        box-shadow: none;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="name-box">
+        <h1>KB</h1>
+        <h2>Kashif Baig</h2>
+      </div>
+
+      <div>
+        <h3 class="section-title">Summary</h3>
+        <p><b>Automation Engineer</b> with 2.5+ years of experience specializing in test automation framework development, CI/CD integration, and infrastructure testing. Proven expertise in designing robust automation solutions using Selenium/Java, API testing, and Agile methodologies.</p>
+      </div>
+
+      <div>
+        <h3 class="section-title">Skills</h3>
+        <ul>
+          <li><b>Automation Tools:</b> Selenium WebDriver (Java)</li>
+          <li><b>Framework:</b> Data Driven, POM, TestNG, Log4j</li>
+          <li><b>CI/CD:</b> Jenkins, Git / GitHub</li>
+          <li><b>Testing Types:</b> Functional, API, UAT, Cross-Browser</li>
+          <li><b>Tools:</b> Jira, MySQL, Postman</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="section-title">Education</h3>
+        <p>B.Tech in Mechanical Engineering<br>Meerut Institute of Engineering & Technology | 2022</p>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+      <h2>Contact</h2>
+      <p><b>Phone:</b> 72488...</p>
+      <p><b>Email:</b> kashifbaigqa@gmail.com</p>
+      <p><b>Address:</b> Uttar Pradesh, India</p>
+      <p><b>LinkedIn:</b> /kashif-baig</p>
+
+      <h2>Experience</h2>
+      <div class="job">
+        <h3>Cubastion Consulting Pvt. Ltd. | Associate Consultant | Gurugram</h3>
+        <p><i>01/2025 – Present</i></p>
+        <ul>
+          <li>Automated 100+ test cases (Selenium/TestNG), reducing regression time by 30%.</li>
+          <li>Logged 120+ defects in Jira (98% closure rate).</li>
+          <li>Integrated tests into Jenkins pipelines.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Wipro | Associate Analyst | Noida</h3>
+        <p><i>04/2022 – 05/2024</i></p>
+        <ul>
+          <li>Cut 200+ hours/year manual effort by automating 70% regression tests.</li>
+          <li>Validated 15+ workflows using SQL & API testing.</li>
+          <li>Mentored 3 junior testers, boosting team productivity by 25%.</li>
+        </ul>
+      </div>
+
+      <h2>Certificates</h2>
+      <ul>
+        <li>Agile/Scrum (Udemy)</li>
+        <li>Core Java for Automation (Udemy)</li>
+        <li>SDET (TheTestingAcademy)</li>
+      </ul>
+
+      <h2>Personal Information</h2>
+      <p><b>DOB:</b> 01/01/20xx</p>
+      <p><b>Nationality:</b> India</p>
+      <p><b>Marital Status:</b> Unmarried</p>
+    </div>
+  </div>
+</body>
+</html>
